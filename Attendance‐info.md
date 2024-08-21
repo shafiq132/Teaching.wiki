@@ -7,3 +7,7 @@ This file contains Google Sheets links where attendance of each subject is being
 ## BSCS 7 - Morning
 
 [ Artificial Intelligence (AI)  Attendance and Lab Evaluation](https://docs.google.com/spreadsheets/d/1Bj7iebQD21KsjHpvqcol8rLY717Yn2q764E2eIC-q5Q/edit?usp=sharing)
+
+
+## BSCS 5 - Morning
+Computer Organization and Assembly Language
