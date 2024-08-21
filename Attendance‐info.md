@@ -1,6 +1,6 @@
 
 
-This file contains Google Sheets link where attendance of each subject is being managed.
+This file contains Google Sheets links where attendance of each subject is being managed.
 
 # Semester:   Fall 2024
 
