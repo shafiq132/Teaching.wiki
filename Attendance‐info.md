@@ -10,4 +10,4 @@ This file contains Google Sheets links where attendance of each subject is being
 
 
 ## BSCS 5 - Morning
-Computer Organization and Assembly Language
+[Computer Organization and Assembly Language](https://docs.google.com/spreadsheets/d/1PbImcgONSDgTfO1M2BbbYCBFLXHIQiOYiXry1VMtoOY/edit?usp=sharing)
