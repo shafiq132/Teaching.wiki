@@ -4,4 +4,6 @@ This file contains Google Sheets link where attendance of each subject is being 
 
 # Semester:   Fall 2024
 
-[Artificial Intelligence (AI) Attendance and Lab Evaluation](https://docs.google.com/spreadsheets/d/1Bj7iebQD21KsjHpvqcol8rLY717Yn2q764E2eIC-q5Q/edit?usp=sharing)
+## BSCS 7 - Morning
+
+[ Artificial Intelligence (AI)  Attendance and Lab Evaluation](https://docs.google.com/spreadsheets/d/1Bj7iebQD21KsjHpvqcol8rLY717Yn2q764E2eIC-q5Q/edit?usp=sharing)
