@@ -20,5 +20,5 @@ This file contains Google Sheets links where attendance of each subject is being
 ## BSIT 7 - Evening
 [Data Mining](https://docs.google.com/spreadsheets/d/1fG2YZEw6_1aRs6Wp0-0TnYtyZnUaQF1W6KahpgcorhY/edit?usp=sharing)
 
-### [Assignment Submission Link](https://bit.ly/ue-submit)
+### [Assignment Submission Link](https://bit.ly/hms-submit)
 
